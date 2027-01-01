@@ -91,6 +91,8 @@ Most commercial SCA tools support multiple programming languages like Java, Pyth
 * [Debricked](https://debricked.com/)
 
 
+* [Molosk](https://molosk.com) - Dependency reputation score (0-100), 3D dependency map, local scanner (84 rules, code stays local), GitHub PR check, and MCP integration. Proprietary/freemium with a free account.
+
 ## SCA Vulnerability Databases
 
 * [National Vulnerability Database](https://nvd.nist.gov/)
